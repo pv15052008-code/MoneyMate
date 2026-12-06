@@ -150,3 +150,34 @@ cd frontend
 npm run lint
 npm run build
 ```
+## Live Deployment
+
+MoneyMate is successfully deployed and accessible online.
+
+### Live Application
+**Frontend:** https://moneymate-ruddy.vercel.app
+
+### Backend API
+**Backend:** https://moneymate-backend-7yfq.onrender.com
+
+### GitHub Repository
+https://github.com/pv15052008-code/MoneyMate
+
+### Deployment Details
+- Frontend Hosting: Vercel
+- Backend Hosting: Render
+- Database: MongoDB Atlas
+- Frontend Framework: React + Vite
+- Backend: Node.js + Express.js
+
+### Main Features
+- User Signup and Login
+- Personal Dashboard
+- Income and Expense Management
+- Transaction Search and Filtering
+- Monthly Budgets and Overspending Alerts
+- Savings Goals and Add Funds
+- Recurring Payments
+- Financial Analytics and Charts
+- Profile Settings and Custom Categories
+- CSV Export
